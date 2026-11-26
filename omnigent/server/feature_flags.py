@@ -67,6 +67,7 @@ class Feature(StrEnum):
     FLOATING_PANES = "floating_panes"
     SHARED_SESSION_UPDATES_SOCKET = "shared_session_updates_socket"
     WARM_SWITCH_KEEP_MOUNTED_UI = "warm_switch_keep_mounted_ui"
+    PULL_REQUESTS_V2 = "pull_requests_v2"
 
 
 class FeatureIntent(StrEnum):
@@ -396,6 +397,12 @@ FEATURE_DEFINITIONS: tuple[FeatureDefinition, ...] = (
         ),
         owner="web",
         review_by_release="0.28.0",
+    ),
+    FeatureDefinition(
+        feature=Feature.PULL_REQUESTS_V2,
+        description="Show pull requests on the new page and list in the tabs sidebar",
+        owner="web",
+        review_by_release="0.29.0",
     ),
 )
 
